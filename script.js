@@ -1,5 +1,27 @@
 const $ = (id) => document.getElementById(id);
 const welcome = $("welcome"), choice = $("choice"), result = $("result");
+
+const EMAILJS_PUBLIC_KEY = "CudMQ1oETCH7ddvHH";
+const EMAILJS_SERVICE_ID = "service_3zp1dla";
+const EMAILJS_TEMPLATE_ID = "template_zuvz6q8";
+
+emailjs.init({
+  publicKey: EMAILJS_PUBLIC_KEY
+});
+
+function sendAlert(eventName, details) {
+  emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
+    message: "Malaika interacted with her surprise website.",
+    event: eventName,
+    details: details,
+    time: new Date().toLocaleString()
+  }).then(() => {
+    console.log("Email alert sent!");
+  }).catch((error) => {
+    console.error("Email alert failed:", error);
+  });
+}
+
 const passCopy = {
   eyebrow: "LOOK AT YOU, MISS MALAIKA",
   title: "YOU DID IT, MY BEAUTIFUL GIRL! ✨",
@@ -24,11 +46,24 @@ function showResult(type) {
   $("resultMessage").textContent = copy.message; $("germanNote").textContent = copy.german;
   $("letterText").textContent = copy.letter; $("resultArt").textContent = copy.art;
   choice.classList.add("hidden"); result.classList.remove("hidden"); $("secretNote").classList.add("hidden");
-  result.scrollIntoView({behavior:"smooth", block:"start"}); if (type === "pass") celebrate();
+  result.scrollIntoView({behavior:"smooth", block:"start"});
+
+sendAlert(
+  "Exam result",
+  type === "pass"
+    ? "Malaika PASSED her theory test! 🎉"
+    : "Malaika selected: Not this time."
+);
+
+if (type === "pass") celebrate();
 }
 document.querySelectorAll(".redeem").forEach(button => button.addEventListener("click", () => {
   button.textContent = "CLAIMED WITH LOVE ✓"; button.classList.add("redeemed"); button.disabled = true;
   showToast(`Coupon saved: ${button.dataset.coupon} ♥`);
+  sendAlert(
+  "Coupon claimed",
+  `Malaika claimed: ${button.dataset.coupon}`
+);
 }));
 $("secretButton").addEventListener("click", () => {
   $("secretNote").classList.toggle("hidden");

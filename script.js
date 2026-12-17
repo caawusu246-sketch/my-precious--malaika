@@ -12,7 +12,7 @@ const retryCopy = {
   eyebrow: "A LITTLE REMINDER FOR MY HONEY BEAR",
   title: "NOT THIS TIME. STILL SO, SO PROUD. ♡",
   message: "Babe, take a breath. I know you wanted a different result, and you’re allowed to feel disappointed. But please don’t let one test make you forget how far you’ve come. I watched you learn, wrestle with those questions, get frustrated, go back, and make time to study even when you had a hundred other things to do. None of that effort disappears because of one result. This is a setback, not a full stop. When you’re ready, take what you learned, get back up and go again. I’ll be beside you, cheering you on every step.",
-  german: "Noch nicht, beautiful — aber das bedeutet nicht, dass du es nicht schaffen wirst. Schritt für Schritt. Ich glaube an dich. ♡",
+  german: "Noch nicht, beautiful❤️aber das bedeutet nicht, dass du es nicht schaffen wirst. Schritt für Schritt. Ich glaube an dich. ♡",
   letter: "My babyyy,\n\nPlease read this slowly: I am proud of you, and that does not change today. Not one bit. I’ve seen how hard you’ve worked and how much you’ve grown. I’ve watched you make time to learn, get caught up on a tricky question, and keep going until it made sense. That determination is still yours. One exam cannot take it away.\n\nIf today wasn’t your day, let it become motivation for the next one — not a reason to doubt yourself. Rest if you need to, learn from what happened, and then we go again. Alhamdulillah for the strength to keep trying and for every lesson along the way. No shame, no pressure, and no less love from me. I’m in your corner, Miss Malaika. Always. ♡",
   art: "♡"
 };

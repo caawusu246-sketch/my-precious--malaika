@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7e8e6">
+  <title>For My Pretty Malaika ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="page-shell">
+    <header class="topline"><span>MADE WITH LOVE</span><span class="tiny-heart">♥</span><span>JUST FOR YOU</span></header>
+
+    <section class="hero" id="welcome">
+      <div class="eyebrow"><span class="sparkle">✧</span> A LITTLE SOMETHING FOR YOU <span class="sparkle">✧</span></div>
+      <div class="envelope-wrap" aria-hidden="true">
+        <div class="envelope-shadow"></div>
+        <div class="envelope">
+          <div class="envelope-back"></div><div class="letter"><span>For my</span><strong>Pretty Malaika</strong><i>with all my love</i></div>
+          <div class="envelope-front"></div><div class="envelope-flap"></div>
+          <div class="seal">♥</div>
+        </div>
+        <span class="float-heart heart-a">♡</span><span class="float-heart heart-b">✧</span><span class="float-heart heart-c">♡</span>
+      </div>
+      <p class="kicker">To my favourite girl,</p>
+      <h1>Today is a big day.<br><em>And I’m already proud of you.</em></h1>
+      <p class="intro">Whatever your result says, it could never change how much I believe in you. Open this little gift when you're ready. ♡</p>
+      <button class="primary-button" id="openGift">OPEN YOUR LITTLE SURPRISE <span>→</span></button>
+      <p class="microcopy">A small reminder that you are loved, always.</p>
+    </section>
+
+    <section class="choice-section hidden" id="choice" aria-live="polite">
+      <div class="section-divider"><span>♡</span></div>
+      <p class="eyebrow">FIRST THINGS FIRST</p>
+      <h2>So, my love…<br><em>how did it go?</em></h2>
+      <p class="section-copy">Be honest. There is a little surprise here for every outcome.</p>
+      <div class="choice-grid">
+        <button class="choice-card pass-card" data-result="pass">
+          <span class="choice-icon">✦</span><strong>I PASSED!</strong><small>WE DID IT! / ICH HABE BESTANDEN!</small><span class="choice-arrow">↗</span>
+        </button>
+        <button class="choice-card retry-card" data-result="retry">
+          <span class="choice-icon">♡</span><strong>Not this time.</strong><small>NOCH NICHT — ABER ICH GEBE NICHT AUF.</small><span class="choice-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="result-section hidden" id="result" aria-live="polite">
+      <div class="result-art" id="resultArt">✧</div>
+      <p class="eyebrow" id="resultEyebrow">THIS IS YOUR MOMENT</p>
+      <h2 id="resultTitle"></h2>
+      <p class="result-message" id="resultMessage"></p>
+      <p class="german-note" id="germanNote"></p>
+      <div class="divider-line"><span>♡</span></div>
+      <div class="letter-card">
+        <p class="letter-label">A NOTE FROM YOUR BIGGEST FAN</p>
+        <p id="letterText"></p>
+        <p class="signature">All my love, always. <span>♥</span></p>
+      </div>
+      <section class="coupon-area" id="couponArea">
+        <p class="eyebrow">A FEW LITTLE TREATS</p>
+        <h3>Your reward box</h3>
+        <p class="section-copy">Because you deserve to be spoiled. Pick a coupon and redeem it whenever you like.</p>
+        <div class="coupon-grid">
+          <article class="coupon">
+            <div class="coupon-icon">🍝</div><p class="coupon-tag">COUPON NO. 01</p><h4>Dinner of your choice</h4><p>You choose the place. Dinner is on me.</p>
+            <button class="redeem" data-coupon="Dinner date">REDEEM THIS ♥</button>
+          </article>
+          <article class="coupon">
+            <div class="coupon-icon">💆‍♀️</div><p class="coupon-tag">COUPON NO. 02</p><h4>A relaxing massage</h4><p>Time to relax, unwind and be pampered.</p>
+            <button class="redeem" data-coupon="A relaxing massage">REDEEM THIS ♥</button>
+          </article>
+          <article class="coupon">
+            <div class="coupon-icon">👑</div><p class="coupon-tag">COUPON NO. 03</p><h4>“I can’t say no” day</h4><p>Your day, your wishes. I’ll do my best not to say no.</p>
+            <button class="redeem" data-coupon="I can't say no day">REDEEM THIS ♥</button>
+          </article>
+          <article class="coupon">
+            <div class="coupon-icon">🎀</div><p class="coupon-tag">COUPON NO. 04</p><h4>A surprise date</h4><p>A little plan, just for us. Details kept secret.</p>
+            <button class="redeem" data-coupon="Surprise date">REDEEM THIS ♥</button>
+          </article>
+        </div>
+      </section>
+      <button class="text-button" id="secretButton">P.S. THERE’S ONE MORE LITTLE THING… <span>♡</span></button>
+      <div class="secret-note hidden" id="secretNote"><p>Wenn ich dich sehe, sehe ich nicht nur das Ergebnis eines Tests. Ich sehe deinen Mut, deine Mühe und den Menschen, auf den ich jeden Tag stolz bin. You’ve got this, my pretty girl. And you’ve got me. ♡</p></div>
+      <button class="restart-button" id="restart">← BACK TO THE BEGINNING</button>
+    </section>
+
+    <footer>MADE FOR MY PRETTY MALAIKA <span>♥</span> ALWAYS IN YOUR CORNER</footer>
+  </main>
+  <div class="toast hidden" id="toast" role="status"></div>
+  <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
